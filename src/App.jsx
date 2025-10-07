@@ -1,12 +1,12 @@
 import TodoList from './components/TodoList';
 
-function App() {
+export default function App() {
   return (
-    <div style={{ maxWidth: 500, margin: '0 auto', padding: '20px' }}>
-      <h1>Todo List (Lab 4)</h1>
+    <div style={{maxWidth: 600, margin: '0 auto'}}>
+      <h1>React Lab 5-6</h1>
       <TodoList />
     </div>
   );
 }
 
-export default App;
+
